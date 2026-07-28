@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "sh@gm.com",
+      "password": "123456"
+    },
+    {
+      "username": "aamil@gm.com",
+      "password": "123456"
+    },
+    {
+      "username": "tala@gm.com",
+      "password": "123456"
+    },
+    {
+      "username": "sb@gm.com",
+      "password": "123456"
+    },
+    {
+      "username": "girl@gm.com",
+      "password": "123456"
+    },
+    {
+      "username": "hm@gmail.com",
+      "password": "123456"
+    }
+  ]
+}
