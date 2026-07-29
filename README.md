@@ -36,7 +36,7 @@ Helping Hand, the AI-supported Software Engineering Assistant addresses the acce
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Augmented-Software-Engineering-Assistant.git
+git clone https://github.com/shnkbanik/AI-Augmented-Software-Engineering-Assistant.git
 cd AI-Augmented-Software-Engineering-Assistant
 ```
 
